@@ -40,7 +40,11 @@ public abstract class BinaryTree {
         return output;
     }
 }
+
+
 Flujo del programa
+
+
 1-Primero para poder jugar se debe de correr el servidor en java.
 2-Una vez iniciado el programa de Python se puede acezar a dos ventanas, la primera es la ventana de juego y la segunda es la ventana de los controles la cual explica los controles que se utilizan para poder jugar el juego.
 3-Al tocar el botón de jugar, se despliega una ventana en la cual los dos jugadores deben de escoger entre los cinco personajes disponibles y fijarlos.
