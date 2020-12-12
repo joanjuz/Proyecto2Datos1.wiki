@@ -109,6 +109,8 @@ Un árbol AVL es un árbol binario de búsqueda al cual se le añade la condici�
         root = insertAVl(newNode, root);
     }
 }
+
+
 public NodeAVL insertAVl(NodeAVL newNode, NodeAVL subtree){
 
     NodeAVL newDad = subtree;
@@ -163,7 +165,7 @@ public NodeAVL insertAVl(NodeAVL newNode, NodeAVL subtree){
     return newDad;
 }`
 Splay Tree
-Un árbol Splay es un Árbol binario de búsqueda auto-balanceable, con la propiedad adicional de que a los elementos accedidos recientemente se accederá más rápidamente en accesos posteriores. Realiza operaciones básicas como pueden ser la inserción, la búsqueda y el borrado en un tiempo del orden de O(log n). El método que será mostrado a continuación es el encargado de la inserción de un nuevo nodo a árbol en cuestión:
+Al igual que el árbol AVL, este es una subversión del BST, en la cual se busca organizar el árbol en función de las inserciones, ya que se busca acercar el último nodo insertado en la raíz. Con este fin, se realizan rotaciones para mantener la cualidad del BST, las cuales son zig (derecha), zag (izquierda) y sus respectivas combinaciones.:
 
 `public void insert(int data){
 
