@@ -54,9 +54,10 @@ Flujo del programa
 
 
 1-Primero para poder jugar se debe de correr el servidor en java.
+
 2-Una vez iniciado el programa de Python se puede acezar a dos ventanas, la primera es la ventana de juego y la segunda es la ventana de los controles la cual explica los controles que se utilizan para poder jugar el juego.
-3-Al tocar el botón de jugar, se despliega una ventana en la cual los dos jugadores deben de escoger entre los cinco personajes disponibles y fijarlos.
-4-Una vez que ambos personajes estén fijados se despliega una nueva ventana por seis segundos en donde se muestran las reglas del juego.
-5-Cuando terminan los seis segundos se despliega la ventana de juego, ambos jugadores tienen tres vidas y empiezan la partida sin ningún poder, después de unos segundos empiezan a caer los power ups y los tokens de los arboles. Hay tres powerups diferentes air jump, force push y shield. Constantemente existe una comunicación entre java y python en la cual se construyen los árboles basados en los tokens recolectados, realizando envíos cada 2 segundos durante el evento. El evento acaba cuando un jugador complete el árbol, o bien, cuando se acabe el tiempo, el cual es de 90 segundos.
-6-Hay dos maneras de ganar, uno el primer jugador que construya un árbol completo o si el contrincante pierde todas sus vidas.
+
+3-Ambos jugadores tienen tres vidas y empiezan la partida sin ningún poder, después de unos segundos empiezan a caer los power ups y los tokens de los arboles. Hay tres powerups diferentes air jump, force push y shield. Constantemente existe una comunicación entre java y python en la cual se construyen los árboles basados en los tokens recolectados, realizando envíos cada 2 segundos durante el evento. El evento acaba cuando un jugador complete el árbol, o bien, cuando se acabe el tiempo, el cual es de 90 segundos.w
+
+4-Hay dos maneras de ganar, uno el primer jugador que construya un árbol completo o si el contrincante pierde todas sus vidas.
 Cuando uno de los dos jugadores gana, se despliega una ventana en donde sale el nombre y la imagen del jugador que ganó.
