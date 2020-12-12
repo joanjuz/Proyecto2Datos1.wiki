@@ -26,8 +26,11 @@ public static EventHandler getInstace(String type, int elems){
     }
     return instance;
 }
+
+
 Template Method
 Este es un patrón de diseño de comportamiento, en la superclase se define un esqueleto de un algoritmo y esto permite que las subclases sobrescriban diferentes pasos del algoritmo sin cambiar su estructura original. Este patrón se utilizó para los árboles binarios, ya que estos tienen una parte parecida (imagen del token, momento de caída, colección del jugador, etc) entonces se implementa un template donde se coloca toda la información necesaria del árbol en cuestión.
+
 
 public abstract class BinaryTree {
     protected Node root = null;
