@@ -111,6 +111,7 @@ Un árbol AVL es un árbol binario de búsqueda al cual se le añade la condici�
 }
 
 
+
 public NodeAVL insertAVl(NodeAVL newNode, NodeAVL subtree){
 
     NodeAVL newDad = subtree;
@@ -164,7 +165,10 @@ public NodeAVL insertAVl(NodeAVL newNode, NodeAVL subtree){
     }
     return newDad;
 }`
+
+
 Splay Tree
+
 Al igual que el árbol AVL, este es una subversión del BST, en la cual se busca organizar el árbol en función de las inserciones, ya que se busca acercar el último nodo insertado en la raíz. Con este fin, se realizan rotaciones para mantener la cualidad del BST, las cuales son zig (derecha), zag (izquierda) y sus respectivas combinaciones.:
 
 `public void insert(int data){
