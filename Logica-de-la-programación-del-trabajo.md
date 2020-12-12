@@ -1,3 +1,12 @@
+En Super Tree Bros, es necesario completar diversos eventos que ocurren durante la partida. Más específicamente, estos eventos son construir un árbol binario determinado. Esto es posible gracias a los tokens que caen hasta las plataformas, donde los jugadores pueden recogerlos para incrementar su puntuación. Estos tokens son de formas diferentes dependiendo de a cuál árbol pertenecen:
+
+Rombo - BST 
+Cuadrado - B Tree 
+Circulo - AVL 
+Triángulo - Splay 
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 Binary Search Tree
 Un árbol binario de búsqueda, es un árbol binario con la propiedad de que todos los elementos almacenados en el subárbol izquierdo de cualquier nodo x son menores que el elemento almacenado en x ,y todos los elementos almacenados en el subárbol derecho de x son mayores que el elemento almacenado en x. El método que será mostrado a continuación es el encargado de la inserción de un nuevo nodo a árbol en cuestión:
 
@@ -29,7 +38,11 @@ Un árbol binario de búsqueda, es un árbol binario con la propiedad de que tod
         }
     }
 }`  
+
+
+
 B Tree
+
 La idea tras los árboles-B es que los nodos internos deben tener un número variable de nodos hijo dentro de un rango predefinido. Cuando se inserta o se elimina un dato de la estructura, la cantidad de nodos hijo varía dentro de un nodo. Para que siga manteniéndose el número de nodos dentro del rango predefinido, los nodos internos se juntan o se parten. El método que será mostrado a continuación es el encargado de la inserción de un nuevo nodo a árbol en cuestión:
 
 `public boolean add(T value) {
@@ -80,7 +93,10 @@ La idea tras los árboles-B es que los nodos internos deben tener un número var
 
     return true;
 }`
+
+
 AVL Tree
+
 Un árbol AVL es un árbol binario de búsqueda al cual se le añade la condición de equilibrio. Esta condición se refiere a cada nodo, donde la altura de los subárboles, tanto izquierdo como derecho pueden diferir a lo sumo en una unidad en relación con su altura. El método que será mostrado a continuación es el encargado de la inserción de un nuevo nodo a árbol en cuestión:
 
 `public void insert(int data){
